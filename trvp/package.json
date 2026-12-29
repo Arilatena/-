@@ -1,0 +1,17 @@
+{
+  "name": "trvp-023-kalinina",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Клиент-серверное приложение для цветочного салона",
+  "type": "module",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test tests/*.test.js",
+    "test:db": "node --test tests/integration.js"
+  },
+  "engines": { "node": ">=22" },
+  "dependencies": {
+    "express": "5.3.0",
+    "mysql2": "3.27.0"
+  }
+}

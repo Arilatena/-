@@ -1,0 +1,11 @@
+USE kalinina;
+SHOW TABLES;
+SHOW CREATE TABLE bouquets;
+SHOW CREATE TABLE clients;
+SHOW CREATE TABLE couriers;
+SHOW CREATE TABLE orders;
+SHOW CREATE TABLE order_items;
+SHOW CREATE TABLE monthly_reports;
+SHOW TRIGGERS;
+SHOW CREATE PROCEDURE create_order_proc;
+SHOW CREATE PROCEDURE GenerateMonthlyReport;
